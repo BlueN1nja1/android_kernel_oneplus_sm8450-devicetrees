@@ -623,9 +623,14 @@
 		size = <0x0 0x800000>;
 	};
 
-	ramoops_mem: ramoops_region {
-		alloc-ranges = <0x0 0x00000000 0xffffffff 0xffffffff>;
-		size = <0x0 0x200000>;
+	ramoops_mem: ramoops@b0000000 {
+		compatible = "ramoops";
+		reg = <0x0 0xb0000000 0x0 0x200000>;
+		record-size = <0x40000>;
+		console-size = <0x80000>;
+		ftrace-size = <0x40000>;
+		pmsg-size = <0x40000>;
+		ecc-size = <16>;
 		no-map;
 	};
 
