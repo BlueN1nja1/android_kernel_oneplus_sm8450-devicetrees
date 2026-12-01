@@ -170,8 +170,8 @@
 
 //#ifdef OPLUS_FEATURE_CHG_BASIC
 &pm8350b_haptics {
-    qcom,fifo-vmax-mv = <8700>;
-    qcom,old-steady-vmax-mv = <8700>;//8.7v
+    qcom,fifo-vmax-mv = <10000>;
+    qcom,old-steady-vmax-mv = <10000>;//10v
 };
 //#endif
 
